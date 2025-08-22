@@ -1,0 +1,15 @@
+project_name: docvqa-pet
+data:
+  root: ./data
+  raw: ${data.root}/raw
+  bronze: ${data.root}/bronze
+  silver: ${data.root}/silver
+  gold: ${data.root}/gold
+mlflow:
+  tracking_uri: http://localhost:5000
+  s3_endpoint: http://localhost:9000
+  bucket: mlflow
+spark:
+  app_name: docvqa_preprocess
+  master: local[*]
+  shuffle_partitions: 8

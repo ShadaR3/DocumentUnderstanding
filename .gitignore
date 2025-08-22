@@ -1,0 +1,19 @@
+# venv
+.venv/
+# Python cache
+__pycache__/
+*.pyc
+# logs & local data
+airflow/logs/
+mlruns/
+minio_data/
+postgres_data/
+pgadmin_data/
+# dotenv
+.env
+# notebooks checkpoints
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
+data/
